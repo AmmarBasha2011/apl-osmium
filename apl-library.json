@@ -1,0 +1,20 @@
+{
+  "name": "osmium",
+  "package": "osmium",
+  "version": "1.0.0",
+  "title": "مكتبة osmium — مكتبة osmium للغة APL للغة APL",
+  "description": "مكتبة osmium للغة APL. كلمات عربية للغة APL تلف حزمة osmium.",
+  "entry": "osmium_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "osmium"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "osmium"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-osmium"
+}
