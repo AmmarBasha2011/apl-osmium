@@ -3,7 +3,7 @@
  "package": "osmium",
  "version": "1.0.0",
  "title": "مكتبة osmium للغة APL",
- "description": "مكتبة osmium للغة APL. كلمات عربية للغة APL تلف حزمة osmium.",
+ "description": "معالجة ملفات خرائط الشوارع بأسماء عربية: المرشّحات والمساحات والمعالجات.",
  "entry": "osmium_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
